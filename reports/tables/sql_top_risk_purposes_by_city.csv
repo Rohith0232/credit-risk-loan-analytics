@@ -1,0 +1,26 @@
+city,risk_rank,loan_purpose,loans,disbursed_cr,default_rate_pct,loss_cr
+Ahmedabad,1,Debt Consolidation,434,14.8,20.97,1.4
+Ahmedabad,2,Business Expansion,233,7.4,19.74,0.65
+Ahmedabad,3,Medical,139,5.04,18.71,0.46
+Bengaluru,1,Personal,789,28.44,20.79,2.78
+Bengaluru,2,Debt Consolidation,1288,44.9,19.95,4.24
+Bengaluru,3,Business Expansion,715,26.71,18.74,2.22
+Chennai,1,Personal,343,12.0,21.28,1.02
+Chennai,2,Medical,229,8.06,20.09,0.71
+Chennai,3,Education,257,9.44,19.46,0.93
+Delhi NCR,1,Business Expansion,722,25.57,20.36,2.09
+Delhi NCR,2,Debt Consolidation,1244,45.0,17.77,3.68
+Delhi NCR,3,Medical,426,14.42,16.9,1.14
+Delhi NCR,3,Personal,787,27.14,16.9,2.04
+Hyderabad,1,Medical,330,11.41,22.42,1.18
+Hyderabad,2,Business Expansion,508,18.25,20.08,1.73
+Hyderabad,3,Debt Consolidation,969,34.43,19.3,2.99
+Kolkata,1,Business Expansion,251,9.04,20.72,0.9
+Kolkata,2,Personal,243,7.57,20.16,0.84
+Kolkata,3,Education,175,6.04,19.43,0.53
+Mumbai,1,Personal,761,27.23,18.13,2.15
+Mumbai,2,Business Expansion,798,28.17,16.54,2.05
+Mumbai,3,Debt Consolidation,1364,48.69,15.76,3.36
+Pune,1,Business Expansion,332,11.86,22.29,1.14
+Pune,2,Medical,192,6.27,20.31,0.67
+Pune,3,Personal,349,12.38,19.2,1.26
